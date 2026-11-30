@@ -1,0 +1,19 @@
+{
+    "tasks": [
+        {
+            "id": "12df12df",
+            "task": "Nachana Hye Naciyo ke sath",
+            "status": "pending"
+        }
+    ],
+    "users": [
+        {
+            "id": "4sd54s45s12",
+            "name": "Nadeem",
+            "task": [
+                "12df12df"
+            ],
+            "email": "nadeem@gmail.com"
+        }
+    ]
+}
