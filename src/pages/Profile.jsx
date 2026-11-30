@@ -1,6 +1,7 @@
 import React from 'react'
 
 const Profile = () => {
+    let user=JSON.parse(localStorage.getItem("user"))
     return (
         <div>
             <h1>Profile</h1>
