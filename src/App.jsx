@@ -5,8 +5,7 @@ import Register from "./pages/Register";
 import Profile from "./pages/Profile";
 import Home from "./pages/Home";
 let router = createBrowserRouter([
-    { path:"/", element:<Home/>},
-    {path:"/register",element:<Register/>},
+    {path:"/",element:<Register/>},
     {path:"/login" , element:<Login/>},
      {path:"/profile" , element:<Profile/>}
 ])
@@ -14,13 +13,6 @@ let router = createBrowserRouter([
 const App = () => {
   return (
     <div>
-       {/* <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Login />} />
-          <Route path="/register" element={<Register />} />
-          <Route path="/profile" element={<Profile />} />
-        </Routes>
-      </BrowserRouter>  */}
      <RouterProvider router={router}/>
     </div>
   );
